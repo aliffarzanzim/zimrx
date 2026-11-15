@@ -268,12 +268,15 @@ Clinical reference catalogs and datasets are curated from official international
 
 ---
 
-## Generative AI & Human Review Policy
+## Generative AI & Human Engineering Policy
 
-Patient safety is non-negotiable. While AI tools can be used to accelerate development and write tests, all clinical rules, drug interactions, edge cases, database schema and logic must be strictly designed, understood and checked by real physicians and human developers.
+Patient safety and licensing integrity are non-negotiable. ZimRx adheres strictly to open-source authorship and clinical accountability standards.
 
-* **Open Source & License Compliance:** All contributions must be legally compatible with the GNU AGPL-3.0 license and free of third-party copyrighted materials.
-* **Contributor Guidelines:** Contributors using AI assistance for pull requests must personally understand, manually audit, and be able to explain every change they submit.
+**Historical Prototype Disclosure:** Early prototype scaffolding used generative AI assistants for boilerplate synthesis under human architectural direction and clinical auditing. Human maintainers remain accountable for the design, review, and release of project changes.
+
+For contributions going forward, generative AI tools are limited to read-only assistance such as code review, edge-case identification, vulnerability review, and syntax explanation. They must not author or modify code, clinical rules, tests, datasets, or documentation. Contributors must write, understand, and verify their own changes.
+
+Clinical rules, drug interactions, pediatric calculations, and medical workflows require review by licensed or training physicians against authoritative clinical references, including relevant textbooks and WHO guidance. Contributions must comply with the GNU AGPL-3.0 and must not reproduce third-party copyrighted material without permission. See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor requirements.
 
 ---
 

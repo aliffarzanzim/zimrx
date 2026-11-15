@@ -49,14 +49,22 @@ All assertions must pass with 0 failures.
 
 ---
 
-## Policy on AI-Assisted Contributions
+## Generative AI & Human Engineering Policy
 
-Patient safety is non-negotiable. While AI tools can be used to accelerate development and write tests, all clinical rules, drug interactions, edge cases and database logic are strictly designed and checked by real physicians and human developers.
+Patient safety and licensing integrity are non-negotiable. ZimRx adheres strictly to open-source authorship and clinical accountability standards.
 
-* **Human Accountability:** Every submitted line of code must be reviewed, tested, and fully understood by the human contributor. You must be able to explain the logic and design decisions behind your pull request.
-* **Clinical Integrity:** Medical algorithms, dosage calculators, and clinical data structures cannot be accepted without verification against standard clinical reference texts or pharmacopoeias.
-* **FLOSS License Compliance:** All contributions must be strictly compatible with the **GNU Affero General Public License v3.0 (AGPL-3.0)**. Ensure that AI-assisted code does not reproduce copyrighted code from third-party proprietary repositories.
-* **Pull Request Transparency:** If an AI coding assistant was used for significant portions of the contribution, please disclose the tool and describe how the logic was verified in your PR description.
+**Historical Prototype Disclosure:** Early prototype scaffolding used generative AI assistants for boilerplate synthesis under human architectural direction and clinical auditing. Human maintainers remain accountable for the design, review, and release of project changes.
+
+For contributions going forward, generative AI tools are limited to read-only assistance, including:
+
+* Reviewing human-written code and identifying edge cases or vulnerabilities.
+* Explaining syntax or describing potential implementation risks.
+
+AI tools must not author or modify application code, clinical rules, tests, datasets, or documentation. Contributors must personally write, understand, verify, and maintain every change they submit. Disclose any AI assistance used for read-only review in the pull request, including the tool and the scope of its review.
+
+Clinical rules, drug interactions, pediatric calculations, and medical workflows must be checked against authoritative clinical references and reviewed by licensed or training physicians. Contributors must not present unverified clinical content as established guidance.
+
+All contributions must be compatible with the **GNU Affero General Public License v3.0 (AGPL-3.0)**. Do not include third-party copyrighted material unless its license permits redistribution under the project license.
 
 ---
 
