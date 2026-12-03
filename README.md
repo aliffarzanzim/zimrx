@@ -24,6 +24,7 @@
 
 **Prototype Demo**: [Watch the Prototype Video (preview/prototype-preview.mp4)](preview/prototype-preview.mp4) - *Demonstration of the doctor-friendly, ultra-fast prescription workflow.*
 
+Current code base is also a prototype and a reference, the main application will be built by human totally.
 ---
 
 **ZimRx** is an open-source, privacy-first, local-first, high-performance Medical & Healthcare Suite for solo doctors, medical practitioners, and clinics in low-resource or bandwidth-constrained regions. Designed for fully air-gapped and offline environments with zero external network dependencies, it eliminates recurring SaaS subscription costs and guarantees complete patient data privacy and sovereignty.
